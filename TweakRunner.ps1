@@ -218,7 +218,7 @@ $Tweaks = @(
     # No Auto reboot with logged on users
     @{
         Name = "Disable Auto Reboot With Logged On Users"
-        Description = "Disables auto rebooting while there are users logged in. Helps prevent updates from logging you out and restarting while the computer is in use"
+        Description = "Disables auto rebooting while there are users logged in. Helps prevent updates from logging you out and restarting while the computer is in use. [Applies to all users.]"
         RequiresAdmin = $true
 
         # Check still fails 
